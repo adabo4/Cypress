@@ -48,5 +48,5 @@ npm install
 2. Open Cypress:
 
 ```bash
-npx cypress open
+npm run start
 ```
