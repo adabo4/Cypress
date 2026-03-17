@@ -1,0 +1,286 @@
+[
+    {
+        "Name": "Kofola Originál 1,5l",
+        "Price": "1.39",
+        "Medzisucet": "1.39"
+    },
+    {
+        "Name": "Kofola Melón 1,5l",
+        "Price": "1.39",
+        "Medzisucet": "1.39"
+    },
+    {
+        "Name": "Kofola Marhuľa 1,5l",
+        "Price": "1.39",
+        "Medzisucet": "1.39"
+    },
+    {
+        "Name": "Mirinda 1.5 l",
+        "Price": "1.19",
+        "Medzisucet": "1.19"
+    },
+    {
+        "Name": "Vinea červená 1.5 l",
+        "Price": "1.19",
+        "Medzisucet": "1.19"
+    },
+    {
+        "Name": "Vinea biela 1.5 l",
+        "Price": "1.19",
+        "Medzisucet": "1.19"
+    },
+    {
+        "Name": "Pepsi 1.5 l",
+        "Price": "1.39",
+        "Medzisucet": "1.39"
+    },
+    {
+        "Name": "Fanta 1.75 l",
+        "Price": "1.29",
+        "Medzisucet": "1.29"
+    },
+    {
+        "Name": "Sprite 1.5l",
+        "Price": "1.19",
+        "Medzisucet": "1.19"
+    },
+    {
+        "Name": "Coca Cola 1.75l",
+        "Price": "1.29",
+        "Medzisucet": "1.29"
+    },
+    {
+        "Name": "Baldovská citrón 1,5l",
+        "Price": "0.69"
+    },
+    {
+        "Name": "Mitická jemne perlivá 1,5l",
+        "Price": "0.55"
+    },
+    {
+        "Name": "Gordon`s gin  37,5% 0,7l",
+        "Price": "16.49"
+    },
+    {
+        "Name": "Gordon`s gin PINK 37,5% 0,7l",
+        "Price": "16.99"
+    },
+    {
+        "Name": "Bombay Shappire Gin 40% 0,7l",
+        "Price": "23.99"
+    },
+    {
+        "Name": "Old Tower Dry Gin 37,5% 0,7l",
+        "Price": "8.99"
+    },
+    {
+        "Name": "Gin Billingsgate 37,5% 0,7l",
+        "Price": "7.69"
+    },
+    {
+        "Name": "Gin Beefeater 37,5% 0,7l PINK",
+        "Price": "17.89"
+    },
+    {
+        "Name": "Gin Beefeater 40% 0,7l",
+        "Price": "14.99"
+    },
+    {
+        "Name": "Nutline arašidy 100 g",
+        "Price": "1.39"
+    },
+    {
+        "Name": "Slovakia Stix 75 g",
+        "Price": "1.29"
+    },
+    {
+        "Name": "Bake rolls slaninka 80g",
+        "Price": "0.69"
+    },
+    {
+        "Name": "Bake rolls soľ 80g",
+        "Price": "0.69"
+    },
+    {
+        "Name": "Bake rolls pizza 80g ",
+        "Price": "0.69"
+    },
+    {
+        "Name": "Bake rolls cesnak&parmezán&bylinky 80g",
+        "Price": "0.69"
+    },
+    {
+        "Name": "Bake rolls cesnak 80g",
+        "Price": "0.69"
+    },
+    {
+        "Name": "Slovakia chips smotana&cibuľka 100g",
+        "Price": "1.39"
+    },
+    {
+        "Name": "Slovakia chips slaninka 100g",
+        "Price": "1.39"
+    },
+    {
+        "Name": "Slovakia chips solené 100g",
+        "Price": "1.39"
+    },
+    {
+        "Name": "Kukurica pražená BARBECUE 500g",
+        "Price": "3.59"
+    },
+    {
+        "Name": "DRU tyčinky 220g",
+        "Price": "1.79"
+    },
+    {
+        "Name": "Chrumky arašidové 60g",
+        "Price": "0.89"
+    },
+    {
+        "Name": "Arašidy solené 100g",
+        "Price": "1.09"
+    },
+    {
+        "Name": "Tyčinky DRU 170g",
+        "Price": "1.39"
+    },
+    {
+        "Name": "Lay`s Maxx 65g syr&cibuľka",
+        "Price": "1.39"
+    },
+    {
+        "Name": "Lay`s Maxx 65g paprika",
+        "Price": "1.39"
+    },
+    {
+        "Name": "Lay`s Maxx 65g solené",
+        "Price": "1.39"
+    },
+    {
+        "Name": "J.P. Chenet Cabernet Syrah 0,75l",
+        "Price": "4.48"
+    },
+    {
+        "Name": "Villa Vino Rača Dunaj Exclusive 0,75l",
+        "Price": "7.91"
+    },
+    {
+        "Name": "Višňové víno – Náš sad 0,75l",
+        "Price": "3.98"
+    },
+    {
+        "Name": "Matyšák frankovká modrá 0,75l",
+        "Price": "3.39"
+    },
+    {
+        "Name": "Cuveé Chateau červené 0,75 l",
+        "Price": "3.09"
+    },
+    {
+        "Name": "J.P Chenet Medium Sweet 0.7l",
+        "Price": "4.79"
+    },
+    {
+        "Name": "J.P Chenet Merlot 0.7l",
+        "Price": "3.99"
+    },
+    {
+        "Name": "Ruský štandard 1l",
+        "Price": "16.99"
+    },
+    {
+        "Name": "Slivovica Traditional Slovak 0,5l",
+        "Price": "24.89"
+    },
+    {
+        "Name": "Tullamore Dew 40% 0,7l",
+        "Price": "15.99"
+    },
+    {
+        "Name": "Vodka Nicolaus Pomergranate 38% 0.7l",
+        "Price": "7.19"
+    },
+    {
+        "Name": "Fernet stock mango&ginger 27% 1l",
+        "Price": "13.09"
+    },
+    {
+        "Name": "Koniferum borovička 37,5% 1l",
+        "Price": "10.49"
+    },
+    {
+        "Name": "Captain Morgen 35% 0,7 l SPICED GOLD",
+        "Price": "12.99"
+    },
+    {
+        "Name": "Golden ľadová hrozno 38% 0,5l",
+        "Price": "7.49"
+    },
+    {
+        "Name": "Golden čerešňa 40% 0,5l",
+        "Price": "6.49"
+    },
+    {
+        "Name": "Golden hruška 40% 0,5l",
+        "Price": "6.49"
+    },
+    {
+        "Name": "Golden slivka 40% 0,5l",
+        "Price": "6.49"
+    },
+    {
+        "Name": "Golden marhuľa 40% 0,5l",
+        "Price": "6.49"
+    },
+    {
+        "Name": "Golden ľadová jablko 38% 0,5l",
+        "Price": "7.49"
+    },
+    {
+        "Name": "Golden malina 40% 0,5l",
+        "Price": "6.49"
+    },
+    {
+        "Name": "Golden ľadová vlašský orech 38% 0,5l",
+        "Price": "7.49"
+    },
+    {
+        "Name": "Mexicana olé 38% 0,7l gold",
+        "Price": "10.69"
+    },
+    {
+        "Name": "Kozel 11º 0.5l",
+        "Price": "1.19"
+    },
+    {
+        "Name": "Corgoň 10 0.5l",
+        "Price": "0.79"
+    },
+    {
+        "Name": "Zlatý Bažant čierna ríbezľa 0.0º 0.5l",
+        "Price": "0.99"
+    },
+    {
+        "Name": "Radler Zlatý Bažant citrón 0.5l",
+        "Price": "0.90"
+    },
+    {
+        "Name": "Urpiner 14º 0.5l",
+        "Price": "1.19"
+    },
+    {
+        "Name": "Staroprameň Prémium 12 0.5l",
+        "Price": "0.89"
+    },
+    {
+        "Name": "Nutline arašidy 100 g",
+        "Price": "1.39"
+    },{
+        "Name": "Matyšák frankovká modrá rosé 0,75l",
+        "Price": "3.49"
+    },{
+        "Name": "Matyšák Müller Thurgau 0,75l",
+        "Price": "4.29"
+    }
+]

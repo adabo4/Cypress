@@ -1,0 +1,15 @@
+{
+  "name": "my-cypress-projects",
+  "version": "1.0.0",
+  "description": "This project contains basic end-to-end (E2E) tests created using Cypress.",
+  "main": "dovozNakupov.cy.js",
+  "scripts": {
+    "start": "npx cypress open"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.12.0"
+  }
+}
